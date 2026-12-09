@@ -1,4 +1,4 @@
-FROM python:3.15.2-slim
+FROM python:3.15.3-slim
 
 # Install Node.js dependencies
 RUN apt-get update && apt-get install -y --no-install-recommends \
