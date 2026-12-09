@@ -1,6 +1,6 @@
 # Build Stage
 
-FROM python:3.15.2-slim AS builder
+FROM python:3.15.3-slim AS builder
 
 COPY --from=ghcr.io/astral-sh/uv:0.13.13 /uv /uvx /bin/
 
@@ -11,7 +11,7 @@ RUN uv sync --frozen -n --no-dev
 
 # Runtime Stage
 
-FROM python:3.15.2-slim
+FROM python:3.15.3-slim
 
 COPY --from=builder /workspace/.venv /workspace/.venv
 ENV PATH="/workspace/.venv/bin:$PATH"
