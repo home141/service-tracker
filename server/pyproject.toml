@@ -1,5 +1,5 @@
 [build-system]
-requires = ["uv-build==0.13.16"]
+requires = ["uv-build==0.13.17"]
 build-backend = "uv_build"
 
 [project]
