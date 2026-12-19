@@ -2,7 +2,7 @@
 
 FROM python:3.15.3-slim AS builder
 
-COPY --from=ghcr.io/astral-sh/uv:0.13.16 /uv /uvx /bin/
+COPY --from=ghcr.io/astral-sh/uv:0.14.0 /uv /uvx /bin/
 
 WORKDIR /workspace
 
