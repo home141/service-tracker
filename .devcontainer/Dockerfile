@@ -16,4 +16,4 @@ COPY --from=oven/bun:1.5.0-distroless /usr/local/bin/bun /usr/local/bin/
 RUN ln -s /usr/local/bin/bun /usr/local/bin/bunx
 
 # Install Hadolint
-COPY --from=hadolint/hadolint:v2.19.0 /bin/hadolint /bin/
+COPY --from=hadolint/hadolint:v2.20.0 /bin/hadolint /bin/
